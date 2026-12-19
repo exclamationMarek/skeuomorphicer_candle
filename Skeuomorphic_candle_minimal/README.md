@@ -6,8 +6,8 @@ Wokrs OK, not great, but uses very few parts
 * Populate all components as shown
 * Supply from 2xAA batteries (NiMH rechargable preferably)
 * Test if behaves well
-* If does not stay on, increase R1 (27k)
-* If difficult to blow out, reduce R1 (27k)
+* If does not stay on, increase R1 (from 18k to for example 22k)
+* If difficult to blow out, reduce R1 (from 18k to for example 15k)
 
 # Sensitive to battery voltage
 * This design is sensitive to battery voltage
@@ -23,11 +23,12 @@ Wokrs OK, not great, but uses very few parts
 * Not a great design!
 
 # Part list
+![](../images/minimal_kit.jpg)
 * 1x 1.5V miniature tungsten bulb. 3mm or 4mm size, should draw about 130-160mA at 1.5V
 * 1x SI2302 N-MOS (or similar. Vgs(th) should be about 0.7V)
 * 1x 100k NTC thermistor in 0603 package
-* 2x 22R resistors in 0603 package
-* 1x 27k resistor in 0603 package
+* 2x 27R resistors in 0603 package
+* 1x 18k resistor in 0603 package
 * 1x battery holder for 2xAA
-* 2x AA battery (NiMH rechargable works great)
+* 2x AA battery (NiMH rechargable works great, I recommend IKEA LADDA 1900mAh)
 
